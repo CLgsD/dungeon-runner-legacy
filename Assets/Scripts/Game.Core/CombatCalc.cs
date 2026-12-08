@@ -6,7 +6,7 @@ namespace Game.Core
     {
         public int Damage(string monsterType, int atk)
         {
-            if (monsterType == "slime") return atk - 1;
+            if (monsterType == "slime") return System.Math.Max(0, atk - 1);
             else if (monsterType == "boss") return (int)(atk * 0.7f);
             else if (monsterType == "golem") return atk / 2;
             return atk;
